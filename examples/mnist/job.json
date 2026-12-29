@@ -1,0 +1,18 @@
+{
+  "name": "mnist",
+  "target": {
+    "language": "Python (numpy)",
+    "command": [
+      "python",
+      "expand_target.py"
+    ]
+  },
+  "max_chars": 57,
+  "intent": "手書き文字認識。実例（57文字の文字列とnumpyだけで数字を判定するコード）と同じ事ができればいい",
+  "threshold": null,
+  "data": {
+    "search": "data/train.npz",
+    "search_count": 6000,
+    "holdout": "data/t10k.npz"
+  }
+}

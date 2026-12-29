@@ -1,0 +1,26 @@
+{
+  "string": "mAmardaE-Y$Wqa$O_ZuFJK)x=8RdV}s}kQSG!]U&{z/-3G}1^)#]!~u-P",
+  "chars": 57,
+  "score": 0.92683,
+  "seed": 1,
+  "method": "gpu_search.py",
+  "rule": {
+    "int_bits": 64,
+    "signed": true,
+    "k0": 11,
+    "n": 10,
+    "alphabet": " !#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+    "combine": {
+      "count": 1,
+      "mode": "wrap"
+    },
+    "layout": {
+      "length": 570
+    }
+  },
+  "previous": {
+    "string": ".H.#&&*-*4!-Muy/bZDF(OrXmxr366sqon#G^ftFZbDS8G}]HOa];FU9P",
+    "score": 0.899,
+    "seed": 4
+  }
+}

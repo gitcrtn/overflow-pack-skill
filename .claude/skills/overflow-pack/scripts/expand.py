@@ -80,6 +80,19 @@ class Expander:
         stop = min(start + self.n, self.length)
         data[start:stop] = self.block(codes, g)[:stop - start]
 
+    def swaps(self, codes, position):
+        """position を文字集合の各文字に替えたときの (開始位置, 値の表 文字数 x 幅)。"""
+        g = position // self.count
+        start = g * self.n
+        table = self._raw if self.mode == "wrap" else self._float
+        total = None
+        for q in range(g * self.count, (g + 1) * self.count):
+            term = table if q == position else table[codes[q]]
+            total = term if total is None else total + term
+        if self.mode == "wrap":
+            total = self._read(total)
+        return start, total[:, :min(self.n, self.length - start)]
+
     def data(self, codes):
         blocks = [self.block(codes, g) for g in range(self.groups)]
         return np.concatenate(blocks)[:self.length]

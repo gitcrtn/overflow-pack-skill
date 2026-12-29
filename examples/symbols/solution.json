@@ -1,0 +1,25 @@
+{
+  "string": "3b&i*Z$OFY^~V-EC6>h:$&3B_XRt^B6{zIp>;pBCQ?CqiI/d|p$w^g~]$",
+  "chars": 57,
+  "score": 0.9628333333333333,
+  "seed": 0,
+  "evals": 164897,
+  "evals_at_best": 34783,
+  "restarts": 8,
+  "restart": "full",
+  "seconds": 30.0,
+  "rule": {
+    "int_bits": 64,
+    "signed": true,
+    "k0": 11,
+    "n": 5,
+    "alphabet": " !#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+    "combine": {
+      "count": 1,
+      "mode": "wrap"
+    },
+    "layout": {
+      "length": 285
+    }
+  }
+}

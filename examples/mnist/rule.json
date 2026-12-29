@@ -1,0 +1,14 @@
+{
+  "int_bits": 64,
+  "signed": true,
+  "k0": 11,
+  "n": 10,
+  "alphabet": " !#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_`abcdefghijklmnopqrstuvwxyz{|}~",
+  "combine": {
+    "count": 1,
+    "mode": "wrap"
+  },
+  "layout": {
+    "length": 570
+  }
+}
